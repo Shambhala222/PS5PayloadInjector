@@ -1,0 +1,11 @@
+# macOS & System files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build artifacts & binaries
+.build/
+PS5PayloadInjector_bin
+PS5PayloadInjector_executable
+DMG_Staging/
+*.dmg
