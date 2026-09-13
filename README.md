@@ -1,4 +1,4 @@
-# PS5 Payload Injector for macOS (Silicon) v1.3.0
+# PS5PayloadInjector (MacOS Silicon)
 
 **By Shambhala222**
 
